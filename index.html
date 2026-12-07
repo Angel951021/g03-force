@@ -1659,4 +1659,22 @@
       appState.history = { u1Attempts: 0, u2Attempts: 0, u3Task1Done: false, u3Task2Done: false, u3QuizAttempts: 0 };
       appState.u1 = { step: 'intro', answers: { spring: '', friction: '', magnet: '', gravity: '' }, feedback: null };
       appState.u2 = { step: 'concept', frictionResistance: 50, materialName: '抹布（中等粗糙）', selectedDir: '', feedback: null };
-      appState.u
+      appState.u3 = {
+        step: 'task1',
+        task1Selections: { down: '', left: '', right: '', up: '' },
+        task1Feedback: null,
+        task2: { prediction: '', force: 60, frictionResistance: 20, materialName: 'PP板（光滑）', observed: false, resultText: '' },
+        quizAnswers: {},
+        quizFeedback: null
+      };
+      navigateTo('home');
+    }
+
+    // 視窗載入後啟動系統
+    window.onload = function () {
+      updateTopBadges();
+      renderApp();
+    };
+  </script>
+</body>
+</html>
