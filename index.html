@@ -1663,18 +1663,22 @@
         step: 'task1',
         task1Selections: { down: '', left: '', right: '', up: '' },
         task1Feedback: null,
-        task2: { prediction: '', force: 60, frictionResistance: 20, materialName: 'PP板（光滑）', observed: false, resultText: '' },
+        task2: {
+          prediction: '',
+          force: 60,
+          frictionResistance: 20,
+          materialName: 'PP板（光滑）',
+          observed: false,
+          resultText: ''
+        },
         quizAnswers: {},
         quizFeedback: null
       };
       navigateTo('home');
     }
 
-    // 視窗載入後啟動系統
-    window.onload = function () {
-      updateTopBadges();
-      renderApp();
-    };
+    // 啟動應用程式渲染首頁
+    renderApp();
   </script>
 </body>
 </html>
